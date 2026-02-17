@@ -1,0 +1,13 @@
+services:
+  inserv:
+    build: .
+    ports:
+      # specific ports requested by user
+      - "5130:5130" # Frontend
+      - "8088:8088" # Backend
+    environment:
+      - DATABASE_PATH=/data/inserv.db # Use absolute path to match the volume mount
+    volumes:
+      # Persist database (assuming DATABASE_PATH=./data/inserv.db in .env)
+      - ./data:/data
+    restart: unless-stopped

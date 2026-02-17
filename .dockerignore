@@ -1,0 +1,11 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+.env
+dist
+backend/tmp
+frontend/dist
+frontend/.vite
+frontend/node_modules
+backend/vendor

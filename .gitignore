@@ -1,0 +1,10 @@
+node_modules
+inserv.db
+.env
+dist
+security.md
+data
+FITUR_PENGEMBANGAN.md
+RBAC_DESIGN.md
+TERMINAL_UI_IMPROVEMENTS.md
+backend/server
