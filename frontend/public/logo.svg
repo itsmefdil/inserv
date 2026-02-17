@@ -1,0 +1,55 @@
+<svg width="512" height="512" viewBox="0 0 512 512"
+     xmlns="http://www.w3.org/2000/svg">
+    <defs>
+        <linearGradient id="serverGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#2563eb"/>
+            <stop offset="100%" stop-color="#1e40af"/>
+        </linearGradient>
+        <linearGradient id="terminalGrad" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#111827"/>
+            <stop offset="100%" stop-color="#1f2937"/>
+        </linearGradient>
+    </defs>
+
+    <!-- Background shield -->
+    <path d="M96 96 L416 96 L416 320 L256 448 L96 320 Z"
+          fill="#0f172a"/>
+
+    <!-- Server stack -->
+    <rect x="160" y="140" width="192" height="48" rx="8"
+          fill="url(#serverGrad)"/>
+    <rect x="160" y="196" width="192" height="48" rx="8"
+          fill="url(#serverGrad)"/>
+
+    <!-- Server lights -->
+    <circle cx="188" cy="164" r="6" fill="#22c55e"/>
+    <circle cx="212" cy="164" r="6" fill="#eab308"/>
+    <circle cx="236" cy="164" r="6" fill="#ef4444"/>
+
+    <circle cx="188" cy="220" r="6" fill="#22c55e"/>
+    <circle cx="212" cy="220" r="6" fill="#eab308"/>
+    <circle cx="236" cy="220" r="6" fill="#ef4444"/>
+
+    <!-- Network nodes -->
+    <circle cx="180" cy="300" r="14" fill="#22c55e"/>
+    <circle cx="256" cy="270" r="14" fill="#38bdf8"/>
+    <circle cx="332" cy="300" r="14" fill="#f97316"/>
+
+    <!-- Network lines -->
+    <line x1="180" y1="300" x2="256" y2="270"
+          stroke="#94a3b8" stroke-width="4"/>
+    <line x1="256" y1="270" x2="332" y2="300"
+          stroke="#94a3b8" stroke-width="4"/>
+
+    <!-- Terminal (SSH) -->
+    <rect x="200" y="320" width="160" height="56" rx="10"
+          fill="url(#terminalGrad)"/>
+
+    <!-- Terminal prompt -->
+    <path d="M222 348 L238 336 L222 324"
+          fill="none" stroke="#22c55e" stroke-width="4"
+          stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="246" y1="348" x2="270" y2="348"
+          stroke="#22c55e" stroke-width="4"
+          stroke-linecap="round"/>
+    </svg>
